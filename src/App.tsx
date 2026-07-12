@@ -99,7 +99,7 @@ function App() {
   const [soundEnabled, setSoundEnabled] = useState(true);
 
   function handleStart() {
-    setIsRunning((previousValue) => !previousValue);
+    setIsRunning((previousValue: boolean) => !previousValue);
   }
 
   function handleReset() {
@@ -235,7 +235,7 @@ function App() {
     if (!isRunning) return;
 
     const timer = window.setInterval(() => {
-      setSeconds((previousSeconds) => {
+      setSeconds((previousSeconds: number) => {
         if (previousSeconds > 1) {
           return previousSeconds - 1;
         }

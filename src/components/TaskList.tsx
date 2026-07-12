@@ -1,5 +1,4 @@
-import type { Mode, Task } from "./types";
-
+import type { Task } from "../types";
 type TaskListProps = {
   tasks: Task[];
   handleToggleTask: (id: number) => void;
